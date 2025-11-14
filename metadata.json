@@ -1,0 +1,5 @@
+{
+  "name": "CV Builder from Document",
+  "description": "An application to fill out a structured curriculum vitae form based on a document and generate a corresponding PDF. Users can input personal, academic, and professional details, and upload a photograph to be included in the final document.",
+  "requestFramePermissions": []
+}
